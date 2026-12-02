@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portal Informasi Anti Bullying</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #263445;
+}
+
+/* TOP BAR */
+.topbar {
+    background: #102f54;
+    color: white;
+    padding: 10px 6%;
+    font-size: 12px;
+}
+
+/* HEADER */
+header {
+    background: white;
+    padding: 22px 6%;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    width: 65px;
+    height: 65px;
+    background: #123b68;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 23px;
+}
+
+.header-text h1 {
+    font-size: 23px;
+    color: #123b68;
+}
+
+.header-text p {
+    font-size: 13px;
+    color: #777;
+    margin-top: 6px;
+}
+
+/* NAVIGATION */
+nav {
+    background: #123b68;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 6%;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 16px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    background: #1b568d;
+}
+
+/* HERO */
+.hero {
+    background:
+    linear-gradient(90deg, rgba(16,47,84,.95), rgba(16,47,84,.65)),
+    url("https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=1400&q=80");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 75px 6%;
+}
+
+.hero h2 {
+    font-size: 36px;
+    max-width: 700px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    line-height: 1.8;
+    color: #e2eaf4;
+}
+
+/* CONTENT */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.section-title {
+    color: #123b68;
+    border-left: 5px solid #e63946;
+    padding-left: 15px;
+    margin-bottom: 25px;
+}
+
+/* NEWS */
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.news-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #e1e5eb;
+    transition: .3s;
+}
+
+.news-card:hover {
+    transform: translateY(-4px);
+}
+
+.news-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.news-content {
+    padding: 20px;
+}
+
+.news-content h3 {
+    color: #123b68;
+    margin-bottom: 12px;
+}
+
+.news-content p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* INFO */
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.info-card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #e1e5eb;
+}
+
+.info-card h3 {
+    color: #123b68;
+    margin-bottom: 12px;
+}
+
+.info-card p {
+    color: #666;
+    line-height: 1.7;
+}
+
+/* STATISTICS */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.stat {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.stat h2 {
+    color: #123b68;
+    font-size: 30px;
+}
+
+.stat p {
+    color: #777;
+    margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #102f54;
+    color: white;
+    padding: 35px 6%;
+}
+
+footer p {
+    color: #c5d4e6;
+    line-height: 1.8;
+    margin-top: 10px;
+}
+
+footer small {
+    display: block;
+    margin-top: 25px;
+    color: #8fa9c7;
+}
+
+@media(max-width:600px) {
+    .header-text h1 {
+        font-size: 17px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    nav a {
+        padding: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+    PORTAL INFORMASI PUBLIK • EDUKASI DAN PENCEGAHAN BULLYING
+</div>
+
+<header>
+
+    <div class="logo">PI</div>
+
+    <div class="header-text">
+        <h1>PORTAL INFORMASI ANTI-BULLYING</h1>
+        <p>Pusat Informasi Edukasi dan Pencegahan Perundungan</p>
+    </div>
+
+</header>
+
+<nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#berita">Berita</a>
+    <a href="#informasi">Informasi</a>
+    <a href="#statistik">Statistik</a>
+    <a href="#kontak">Kontak</a>
+</nav>
+
+<section class="hero" id="beranda">
+
+    <h2>Informasi Publik untuk Lingkungan Aman dan Bebas Bullying</h2>
+
+    <p>
+        Meningkatkan kesadaran masyarakat mengenai pencegahan
+        perundungan, perlindungan korban, serta pentingnya
+        membangun lingkungan yang aman dan saling menghormati.
+    </p>
+
+</section>
+
+<div class="container" id="berita">
+
+    <h2 class="section-title">
+        BERITA DAN PENGUMUMAN
+    </h2>
+
+    <div class="news-grid">
+
+        <div class="news-card">
+
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80">
+
+            <div class="news-content">
+                <h3>Edukasi Pencegahan Bullying</h3>
+
+                <p>
+                    Pentingnya membangun lingkungan pendidikan
+                    yang aman, nyaman, dan bebas dari kekerasan.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="news-card">
+
+            <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=800&q=80">
+
+            <div class="news-content">
+                <h3>Perlindungan Korban Perundungan</h3>
+
+                <p>
+                    Setiap individu berhak mendapatkan
+                    perlindungan dan dukungan ketika mengalami
+                    tindakan perundungan.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="news-card">
+
+            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80">
+
+            <div class="news-content">
+                <h3>Gerakan Anti-Bullying</h3>
+
+                <p>
+                    Bersama menciptakan budaya saling menghormati
+                    dan menghentikan tindakan bullying.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="container" id="informasi">
+
+    <h2 class="section-title">
+        INFORMASI PUBLIK
+    </h2>
+
+    <div class="info-grid">
+
+        <div class="info-card">
+            <h3>Apa Itu Bullying?</h3>
+
+            <p>
+                Bullying merupakan tindakan agresif yang
+                dilakukan secara sengaja dan berulang,
+                sehingga menyebabkan seseorang merasa
+                terintimidasi atau dirugikan.
+            </p>
+        </div>
+
+        <div class="info-card">
+            <h3>Jenis Perundungan</h3>
+
+            <p>
+                Perundungan dapat berupa kekerasan fisik,
+                verbal, sosial, maupun tindakan melalui
+                media digital.
+            </p>
+        </div>
+
+        <div class="info-card">
+            <h3>Langkah Pencegahan</h3>
+
+            <p>
+                Meningkatkan kesadaran, menghormati sesama,
+                melaporkan kejadian, serta memberikan
+                dukungan kepada korban.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="container" id="statistik">
+
+    <h2 class="section-title">
+        DATA INFORMASI
+    </h2>
+
+    <div class="stats">
+
+        <div class="stat">
+            <h2>100%</h2>
+            <p>Komitmen Pencegahan</p>
+        </div>
+
+        <div class="stat">
+            <h2>24/7</h2>
+            <p>Akses Informasi</p>
+        </div>
+
+        <div class="stat">
+            <h2>2026</h2>
+            <p>Tahun Informasi</p>
+        </div>
+
+    </div>
+
+</div>
+
+<footer id="kontak">
+
+    <h2>PORTAL INFORMASI ANTI-BULLYING</h2>
+
+    <p>
+        Portal untuk edukasi dan penyebaran
+        informasi mengenai pencegahan perundungan.
+    </p>
+
+    <small>
+        © 2026 Portal Informasi Anti-Bullying.
+        Situs ini merupakan proyek nasional,
+        situs resmi pemerintah.
+    </small>
+
+</footer>
+
+</body>
+</html>
